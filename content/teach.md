@@ -538,6 +538,15 @@ comments: true
       <a href="https://www.jianguoyun.com/p/DcDC150QwsTCDhjjkq0GIAA">文本分析</a>
       </th>
    </tr>
+      </tr>
+      <tr>
+      <th>
+      <a style="color:#00BFFF;">第六章: </a>
+      </th>
+      <th>
+      <a href="https://www.jianguoyun.com/p/DSZr_W0QwsTCDhiSma4GIAA">神经网络</a>
+      </th>
+   </tr>
 </table>
   
 > **代码与数据**
@@ -573,6 +582,14 @@ comments: true
       </th>
       <th>
       <a href="https://www.jianguoyun.com/p/DeUeFSIQwsTCDhjikq0GIAA">下载</a>
+      </th>
+   </tr>
+   <tr>
+      <th>
+      <a style="color:#00BFFF;">第六章 练习: </a>
+      </th>
+      <th>
+      <a href="https://www.jianguoyun.com/p/DaMRD98QwsTCDhiTma4GIAA">下载</a>
       </th>
    </tr>
   </table>
@@ -611,6 +628,15 @@ comments: true
       </th>
       <th>
       <a href="https://www.jianguoyun.com/p/DaiLlnMQwsTCDhjhkq0GIAA">下载</a>
+      </th>
+   </tr>
+   </tr>
+      <tr>
+      <th>
+      <a style="color:#00BFFF;">作业5: </a>
+      </th>
+      <th>
+      <a href="https://www.jianguoyun.com/p/DQr1PiwQwsTCDhiUma4GIAA">下载</a>
       </th>
    </tr>
   </table>

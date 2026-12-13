@@ -277,7 +277,6 @@ comments: true
       <a href="https://www.jianguoyun.com/p/DQ_CA8UQ-eKIDhid0aIGIAA">债务偿还方法</a>
       </th>
    </tr>
-   </tr>
     <tr>
       <th>
       <a style="color:#00BFFF;">第六章: </a>
@@ -378,18 +377,15 @@ comments: true
       <a href="https://www.jianguoyun.com/p/DRZ9KpcQhsWJDhjn6Z8GIAA">数据</a>
       </th>
    </tr>
-   </tr>
       <tr>
       <th>
       <a href="https://www.jianguoyun.com/p/DXEdnq0QhsWJDhjl8p8GIAA">课后习题数据</a>
       </th>
    </tr>
-   </tr>
       <tr>
       <th>
       <a href="https://www.jianguoyun.com/p/DeFtvNIQhsWJDhj3858GIAA">第四章代码</a>
       </th>
-   </tr>
    </tr>
       <tr>
       <th>
@@ -485,6 +481,11 @@ comments: true
       <a href="https://www.jianguoyun.com/p/DSfGGigQ-eLVDRigo4wGIAA">代码4</a>
       </th>
    </tr>
+   <tr>
+      <th>
+      <a href="https://www.jianguoyun.com/p/DcGluxsQwsTCDhi-oa8GIAA">期末大作业</a>
+      </th>
+   </tr>
 </table>
 
 
@@ -529,7 +530,6 @@ comments: true
       <a href="https://www.jianguoyun.com/p/DawOFMMQwsTCDhiliqwGIAA">聚类分析</a>
       </th>
    </tr>
-   </tr>
       <tr>
       <th>
       <a style="color:#00BFFF;">第五章: </a>
@@ -538,8 +538,7 @@ comments: true
       <a href="https://www.jianguoyun.com/p/DcDC150QwsTCDhjjkq0GIAA">文本分析</a>
       </th>
    </tr>
-      </tr>
-      <tr>
+   <tr>
       <th>
       <a style="color:#00BFFF;">第六章: </a>
       </th>
@@ -592,6 +591,14 @@ comments: true
       <a href="https://www.jianguoyun.com/p/DaMRD98QwsTCDhiTma4GIAA">下载</a>
       </th>
    </tr>
+   <tr>
+      <th>
+      <a style="color:#00BFFF;">第七章 练习: </a>
+      </th>
+      <th>
+      <a href="https://www.jianguoyun.com/p/DeJnS8AQwsTCDhi5oa8GIAA">下载</a>
+      </th>
+   </tr>
   </table>
   
   > **作业**
@@ -621,7 +628,6 @@ comments: true
       <a href="https://www.jianguoyun.com/p/DbDeqZsQwsTCDhimiqwGIAA">下载</a>
       </th>
    </tr>
-   </tr>
       <tr>
       <th>
       <a style="color:#00BFFF;">作业4: </a>
@@ -630,13 +636,28 @@ comments: true
       <a href="https://www.jianguoyun.com/p/DaiLlnMQwsTCDhjhkq0GIAA">下载</a>
       </th>
    </tr>
-   </tr>
       <tr>
       <th>
       <a style="color:#00BFFF;">作业5: </a>
       </th>
       <th>
       <a href="https://www.jianguoyun.com/p/DQr1PiwQwsTCDhiUma4GIAA">下载</a>
+      </th>
+   </tr>
+      <tr>
+      <th>
+      <a style="color:#00BFFF;">作业6: </a>
+      </th>
+      <th>
+      <a href="https://www.jianguoyun.com/p/DRG1w3AQwsTCDhi4oa8GIAA">下载</a>
+      </th>
+   </tr>
+      <tr>
+      <th>
+      <a style="color:#00BFFF;">期末大作业: </a>
+      </th>
+      <th>
+      <a href="https://www.jianguoyun.com/p/DfAVt6wQwsTCDhi7oa8GIAA">下载</a>
       </th>
    </tr>
   </table>

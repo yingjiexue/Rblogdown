@@ -546,8 +546,18 @@ comments: true
       <a href="https://www.jianguoyun.com/p/DSZr_W0QwsTCDhiSma4GIAA">神经网络</a>
       </th>
    </tr>
+   <tr>
+      <th>
+      <a style="color:#00BFFF;">第七章: </a>
+      </th>
+      <th>
+      <a href="https://www.jianguoyun.com/p/DRHOm-8QwsTCDhjOoq8GIAA">贝叶斯网络</a>
+      </th>
+   </tr>
 </table>
-  
+
+
+
 > **代码与数据**
 
 <table style="border-style:none;text-align:left">
